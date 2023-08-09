@@ -1,13 +1,18 @@
-# Azure Sample Function
+# JavaScript Programming Hands-On Lab for Kids
 
-### _Navigation_
+Welcome to the JavaScript Programming Hands-On Lab! 🚀 In this lab, we're going to explore various programming concepts in JavaScript. Get ready for some fun coding adventures!
 
-- [Getting started](./Getting%20started)
-  - [1 Prerequisites](./Prerequisites)
-  - [2 Create a resource group in Azure](./Create%20a%20resource%20group%20in%20Azure)
-  - [3 Create a project in Azure DevOps](./Create%20a%20project%20in%20Azure%20DevOps)
-  - [4 Create Service connection](./Create%20Service%20connection)
-  - [5 Set up the pipeline in Azure Pipelines](./Set%20up%20the%20pipeline%20in%20Azure%20Pipelines)
-    - [5.1 Add pipeline variables](./Set%20up%20the%20pipeline%20in%20Azure%20Pipelines)
+### _Table of Contents_
+
+1. [Introduction to JavaScript](#introduction-to-javascript)
+2. [Variables and Data Types](#variables-and-data-types)
+3. [Conditional Statements (If-Else)](#conditional-statements-if-else)
+4. [Loops (For and While)](#loops-for-and-while)
+5. [Functions](#functions)
+6. [Arrays](#arrays)
+7. [Objects](#objects)
+8. [Event Handling (Click)](#event-handling-click)
+9. [DOM Manipulation](#dom-manipulation)
+10. [Callbacks and Asynchronous Programming](#callbacks-and-asynchronous-programming)
 
 ---
