@@ -13,6 +13,6 @@ Welcome to the JavaScript Programming Hands-On Lab! 🚀 In this lab, we're goin
 7. [Objects](#objects)
 8. [Event Handling (Click)](#event-handling-click)
 9. [DOM Manipulation](#dom-manipulation)
-10.[Callbacks and Asynchronous Programming](#callbacks-and-asynchronous-programming)
+10. [Callbacks and Asynchronous Programming](#callbacks-and-asynchronous-programming)
 
 ---
